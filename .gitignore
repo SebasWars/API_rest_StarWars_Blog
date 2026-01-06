@@ -1,0 +1,66 @@
+# ------------------------
+# Python
+# ------------------------
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.swp
+*.swo
+*.egg-info/
+*.egg
+
+# ------------------------
+# Virtual environments
+# ------------------------
+venv/
+.venv/
+ENV/
+env/
+env.bak/
+
+# ------------------------
+# Flask / general
+# ------------------------
+instance/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# ------------------------
+# Environment variables
+# ------------------------
+.env
+.env.*
+config.py
+
+# ------------------------
+# IDEs / editors
+# ------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ------------------------
+# OS-specific
+# ------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------
+# Test / coverage
+# ------------------------
+htmlcov/
+.coverage
+.pytest_cache/
+nosetests.xml
+coverage.xml
+
+# ------------------------
+# Other temporary files
+# ------------------------
+*.tmp
+*.bak
+*.swp
